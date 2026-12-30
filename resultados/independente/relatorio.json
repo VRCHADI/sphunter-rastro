@@ -1,0 +1,61 @@
+{
+  "candidatos": {
+    "C01": [
+      "lote 01"
+    ],
+    "C02": [
+      "lote 02"
+    ],
+    "C03": [
+      "lote 03"
+    ]
+  },
+  "documentos": [],
+  "referencias": [
+    {
+      "pasta": "R01",
+      "tipo": "prova",
+      "posicoes": [
+        1
+      ],
+      "largura": 96,
+      "altura": 96,
+      "opcoes": {
+        "1": [
+          "C01",
+          "C02"
+        ]
+      },
+      "fora_das_imagens": 0,
+      "divergencias": 0
+    },
+    {
+      "pasta": "R02",
+      "tipo": "prova",
+      "posicoes": [
+        1
+      ],
+      "largura": 96,
+      "altura": 96,
+      "opcoes": {
+        "1": [
+          "C02",
+          "C03"
+        ]
+      },
+      "fora_das_imagens": 0,
+      "divergencias": 0
+    }
+  ],
+  "posicoes": [
+    {
+      "posicao": 1,
+      "estado": "único",
+      "possiveis": [
+        "C02"
+      ],
+      "provas": 2
+    }
+  ],
+  "publicado": true
+}

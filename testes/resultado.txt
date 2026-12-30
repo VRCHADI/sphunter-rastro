@@ -7,3 +7,27 @@
 07 · Um pixel externo diferente bloqueou a publicação.
 08 · Dois contêineres de mídia, um único candidato por pixels.
 09 · Pasta existente preservada.
+Candidatos distintos: 3 · Provas: 1 · Indícios: 0
+Analisando a referência R01…
+RASTRO 2  /  Revisão necessária
+3 candidatos distintos
+01 · empate · C01, C02 · origem —
+R01 · prova · 96 × 96 · sem conferência final
+A igualdade da página não garante a identidade integral das fontes. Confira partes ocultas antes de mudar os recortes.
+Candidatos distintos: 3 · Provas: 1 · Indícios: 0
+Analisando a referência R01…
+RASTRO 2  /  Revisão necessária
+3 candidatos distintos
+01 · empate · C02, C03 · origem —
+R01 · prova · 96 × 96 · sem conferência final
+A igualdade da página não garante a identidade integral das fontes. Confira partes ocultas antes de mudar os recortes.
+Candidatos distintos: 3 · Provas: 2 · Indícios: 0
+Analisando a referência R01…
+Analisando a referência R02…
+RASTRO 2  /  Cópias verificadas
+3 candidatos distintos
+01 · único · C02 · origem lote 02
+R01 · prova · 96 × 96 · 0 pixels divergentes
+R02 · prova · 96 × 96 · 0 pixels divergentes
+A igualdade da página não garante a identidade integral das fontes. Confira partes ocultas antes de mudar os recortes.
+10 · Duas opções por prova. Interseção candidatas/candidata-02.png. Ambas as fontes conferidas integralmente.

@@ -26,7 +26,7 @@ docker run --rm --network none sphunter-rastro:e2e
 
 ## Validação independente
 
-O [caso independente](VALIDACAO.md) fica em `qa/independente/`. O validador exige duas alternativas em cada prova e uma única imagem correta nas duas saídas. A suíte inclui esse caso quando a pasta `qa/independente/` existe. Para validar uma pasta recebida antes do merge, use `bash testes/validar-caso.sh /caminho/para/o/caso`.
+O [caso independente](VALIDACAO.md) fica em `qa/independente/`. O validador exige duas alternativas em cada prova e uma única imagem correta nas duas saídas. A suíte sempre executa esse caso como teste 10. Para validar uma pasta recebida antes do merge, use `bash testes/validar-caso.sh /caminho/para/o/caso`.
 
 ## Fazer uma recuperação
 
@@ -40,8 +40,8 @@ A primeira prova define a arte principal. Cada prova exige seu SVG e uma exporta
 
 ## Resultado real no Debian 13
 
-**9 testes aprovados** com Bash 5.2.37, Inkscape 1.4 e Python 3.12 com Pillow 13. O cartaz admitiu 17 e 33. O ingresso admitiu 17 e 34. Juntos selecionaram 17. Sem a 17, o conflito impediu a gravação. O PDF do ingresso restituiu a imagem integral de 840 × 840. As seis fontes decodificadas coincidiram com o gabarito. A exportação de controle teve zero pixels divergentes em 1.200 × 900. O gabarito só entra na verificação.
+**10 testes aprovados** com Bash 5.2.37, Inkscape 1.4 e Python 3.12 com Pillow 13. O cartaz admitiu 17 e 33. O ingresso admitiu 17 e 34. Juntos selecionaram 17. Sem a 17, o conflito impediu a gravação. O PDF do ingresso restituiu a imagem integral de 840 × 840. As seis fontes decodificadas coincidiram com o gabarito. A exportação de controle teve zero pixels divergentes em 1.200 × 900. O gabarito só entra na verificação.
 
 Veja [o registro](testes/resultado.txt), [o laudo do resgate](resultados/05-resgate/relatorio.html) e [o cartaz editável](resultados/05-resgate/recuperado.svg). Cada ensaio inclui sistema.txt com versão do Linux, memória e disco raiz, sem usuário, hostname ou endereços de rede.
 
-A suíte base passou em um clone limpo e em [Debian 13 isolado sem rede](testes/docker.txt). O caso independente é validado separadamente.
+A suíte base passou em um clone limpo e em [Debian 13 isolado sem rede](testes/docker.txt). O caso independente confirmou a candidata 02 nas duas metades, com zero pixels divergentes. [Laudo do cruzamento](resultados/independente/relatorio.json).
