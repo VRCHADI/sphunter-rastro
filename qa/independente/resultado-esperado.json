@@ -1,0 +1,25 @@
+{
+  "id_imagem": "imagem-rastro",
+  "referencia_ausente": "imagem-a-recuperar.png",
+  "provas": [
+    {
+      "svg": "esquerda.svg",
+      "referencia": "referencias/esquerda.png",
+      "compativeis": [
+        "candidatas/candidata-01.png",
+        "candidatas/candidata-02.png"
+      ]
+    },
+    {
+      "svg": "direita.svg",
+      "referencia": "referencias/direita.png",
+      "compativeis": [
+        "candidatas/candidata-02.png",
+        "candidatas/candidata-03.png"
+      ]
+    }
+  ],
+  "intersecao": [
+    "candidatas/candidata-02.png"
+  ]
+}
