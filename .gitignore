@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+.rastro.*
+/demonstracao/
+/minha-copia/
+/saida/
+*.bundle

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="840" height="296" viewBox="0 0 840 296">
+  <rect width="840" height="296" fill="#e5ef49"/>
+  <defs><clipPath id="faixa"><rect x="0" y="0" width="840" height="126"/></clipPath></defs>
+  <g clip-path="url(#faixa)"><image id="foto0" x="0" y="0" width="840" height="840" xlink:href="arquivo/capa.png"/></g>
+  <text x="34" y="231" font-family="DejaVu Sans" font-weight="700" font-size="90" letter-spacing="-6">ÓRBITA</text>
+  <text x="42" y="265" font-family="DejaVu Sans Mono" font-size="17" letter-spacing="1">MOSTRA DE GRAVURA GENERATIVA</text>
+  <path d="M616 126 V296" stroke="#111" stroke-dasharray="9 7" stroke-width="2"/>
+  <text x="653" y="184" font-family="DejaVu Sans Mono" font-weight="700" font-size="19" letter-spacing="1">INGRESSO</text>
+  <text x="652" y="258" font-family="DejaVu Sans" font-weight="700" font-size="76" letter-spacing="-4">001</text>
+</svg>

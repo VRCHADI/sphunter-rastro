@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="900" viewBox="0 0 1200 900">
+<rect width="1200" height="900" fill="#faf5e9"/>
+<path d="M48 45H1152" stroke="#151515" stroke-width="3"/>
+<text x="43" y="184" font-family="DejaVu Sans" font-size="144" fill="#151515" font-weight="700" letter-spacing="-9">ÓRBITA</text>
+<text x="682" y="103" font-family="DejaVu Sans" font-size="25" fill="#151515" font-weight="700" letter-spacing="-1">MOSTRA DE GRAVURA</text>
+<text x="682" y="135" font-family="DejaVu Sans" font-size="25" fill="#151515" font-weight="700" letter-spacing="-1">GENERATIVA</text>
+<text x="683" y="181" font-family="DejaVu Sans Mono" font-size="19" fill="#151515" font-weight="400" letter-spacing="1">06 ESTUDOS   /   VOL. 01</text>
+<ellipse cx="1090" cy="124" rx="60" ry="21" transform="rotate(0 1090 124)" fill="none" stroke="#151515" stroke-width="2"/>
+<ellipse cx="1090" cy="124" rx="60" ry="21" transform="rotate(15 1090 124)" fill="none" stroke="#151515" stroke-width="2"/>
+<ellipse cx="1090" cy="124" rx="60" ry="21" transform="rotate(30 1090 124)" fill="none" stroke="#151515" stroke-width="2"/>
+<ellipse cx="1090" cy="124" rx="60" ry="21" transform="rotate(45 1090 124)" fill="none" stroke="#151515" stroke-width="2"/>
+<ellipse cx="1090" cy="124" rx="60" ry="21" transform="rotate(60 1090 124)" fill="none" stroke="#151515" stroke-width="2"/>
+<ellipse cx="1090" cy="124" rx="60" ry="21" transform="rotate(75 1090 124)" fill="none" stroke="#151515" stroke-width="2"/>
+<ellipse cx="1090" cy="124" rx="60" ry="21" transform="rotate(90 1090 124)" fill="none" stroke="#151515" stroke-width="2"/>
+<ellipse cx="1090" cy="124" rx="60" ry="21" transform="rotate(105 1090 124)" fill="none" stroke="#151515" stroke-width="2"/>
+<ellipse cx="1090" cy="124" rx="60" ry="21" transform="rotate(120 1090 124)" fill="none" stroke="#151515" stroke-width="2"/>
+<ellipse cx="1090" cy="124" rx="60" ry="21" transform="rotate(135 1090 124)" fill="none" stroke="#151515" stroke-width="2"/>
+<ellipse cx="1090" cy="124" rx="60" ry="21" transform="rotate(150 1090 124)" fill="none" stroke="#151515" stroke-width="2"/>
+<ellipse cx="1090" cy="124" rx="60" ry="21" transform="rotate(165 1090 124)" fill="none" stroke="#151515" stroke-width="2"/>
+<defs><clipPath id="c0"><rect x="48" y="228" width="356" height="236" rx="0"/></clipPath></defs>
+<g clip-path="url(#c0)"><image id="foto0" x="48" y="168" width="356" height="356" xlink:href="anterior/arte-1.png" /></g>
+<text x="48" y="490" font-family="DejaVu Sans Mono" font-size="16" fill="#151515" font-weight="700" letter-spacing="1">01   /   NÚCLEO</text>
+<defs><clipPath id="c1"><rect x="422" y="228" width="356" height="236" rx="0"/></clipPath></defs>
+<g clip-path="url(#c1)"><image id="foto1" x="422" y="168" width="356" height="356" xlink:href="anterior/arte-2.png" /></g>
+<text x="422" y="490" font-family="DejaVu Sans Mono" font-size="16" fill="#151515" font-weight="700" letter-spacing="1">02   /   PULSO</text>
+<defs><clipPath id="c2"><rect x="796" y="228" width="356" height="236" rx="118"/></clipPath></defs>
+<g clip-path="url(#c2)"><image id="foto2" x="796" y="168" width="356" height="356" xlink:href="anterior/arte-3.png" /></g>
+<text x="796" y="490" font-family="DejaVu Sans Mono" font-size="16" fill="#151515" font-weight="700" letter-spacing="1">03   /   ECLIPSE</text>
+<defs><clipPath id="c3"><rect x="48" y="526" width="356" height="236" rx="0"/></clipPath></defs>
+<g clip-path="url(#c3)"><image id="foto3" x="48" y="466" width="356" height="356" xlink:href="anterior/arte-4.png" /></g>
+<text x="48" y="788" font-family="DejaVu Sans Mono" font-size="16" fill="#151515" font-weight="700" letter-spacing="1">04   /   VÓRTICE</text>
+<defs><clipPath id="c4"><rect x="422" y="526" width="356" height="236" rx="0"/></clipPath></defs>
+<g clip-path="url(#c4)"><image id="foto4" x="422" y="466" width="356" height="356" xlink:href="anterior/arte-5.png" /></g>
+<text x="422" y="788" font-family="DejaVu Sans Mono" font-size="16" fill="#151515" font-weight="700" letter-spacing="1">05   /   CAMPO</text>
+<defs><clipPath id="c5"><rect x="796" y="526" width="356" height="236" rx="0"/></clipPath></defs>
+<g clip-path="url(#c5)"><image id="foto5" x="796" y="466" width="356" height="356" xlink:href="anterior/arte-6.png" /></g>
+<text x="796" y="788" font-family="DejaVu Sans Mono" font-size="16" fill="#151515" font-weight="700" letter-spacing="1">06   /   TRAJETÓRIA</text>
+<path d="M48 821H1152" stroke="#151515" stroke-width="3"/>
+<text x="48" y="859" font-family="DejaVu Sans" font-size="17" fill="#151515" font-weight="700" letter-spacing="0">ATELIÊ ABERTO   +   LABORATÓRIO DE IMAGEM</text>
+<text x="944" y="859" font-family="DejaVu Sans Mono" font-size="17" fill="#151515" font-weight="400" letter-spacing="1">SÉRIE EXPERIMENTAL</text>
+</svg>

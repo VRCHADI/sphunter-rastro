@@ -1,0 +1,216 @@
+{
+  "candidatos": {
+    "C01": [
+      "lote 01"
+    ],
+    "C02": [
+      "lote 02"
+    ],
+    "C03": [
+      "lote 03"
+    ],
+    "C04": [
+      "lote 04"
+    ],
+    "C05": [
+      "lote 05"
+    ],
+    "C06": [
+      "lote 06"
+    ],
+    "C07": [
+      "lote 07"
+    ],
+    "C08": [
+      "lote 08"
+    ],
+    "C09": [
+      "lote 09"
+    ],
+    "C10": [
+      "lote 10"
+    ],
+    "C11": [
+      "lote 11"
+    ],
+    "C12": [
+      "lote 12"
+    ],
+    "C13": [
+      "lote 13"
+    ],
+    "C14": [
+      "lote 14"
+    ],
+    "C15": [
+      "lote 15"
+    ],
+    "C16": [
+      "lote 16"
+    ],
+    "C17": [
+      "lote 17"
+    ],
+    "C18": [
+      "lote 18"
+    ],
+    "C19": [
+      "lote 19"
+    ],
+    "C20": [
+      "lote 20"
+    ],
+    "C21": [
+      "lote 21"
+    ],
+    "C22": [
+      "lote 22"
+    ],
+    "C23": [
+      "lote 23"
+    ],
+    "C24": [
+      "lote 24"
+    ],
+    "C25": [
+      "lote 25"
+    ],
+    "C26": [
+      "lote 26"
+    ],
+    "C27": [
+      "lote 27"
+    ],
+    "C28": [
+      "lote 28"
+    ],
+    "C29": [
+      "lote 29"
+    ],
+    "C30": [
+      "lote 30"
+    ],
+    "C31": [
+      "lote 31"
+    ],
+    "C32": [
+      "lote 32"
+    ],
+    "C33": [
+      "lote 33"
+    ],
+    "C34": [
+      "PDF 1"
+    ]
+  },
+  "documentos": [
+    "PDF 1"
+  ],
+  "referencias": [
+    {
+      "pasta": "R01",
+      "tipo": "prova",
+      "posicoes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "largura": 480,
+      "altura": 360,
+      "opcoes": {
+        "1": [
+          "C32",
+          "C34"
+        ],
+        "2": [
+          "C04"
+        ],
+        "3": [
+          "C28"
+        ],
+        "4": [
+          "C11"
+        ],
+        "5": [
+          "C22"
+        ],
+        "6": [
+          "C08"
+        ]
+      },
+      "fora_das_imagens": 0,
+      "divergencias": 0
+    },
+    {
+      "pasta": "R02",
+      "tipo": "prova",
+      "posicoes": [
+        1
+      ],
+      "largura": 630,
+      "altura": 222,
+      "opcoes": {
+        "1": [
+          "C33",
+          "C34"
+        ]
+      },
+      "fora_das_imagens": 0,
+      "divergencias": 0
+    }
+  ],
+  "posicoes": [
+    {
+      "posicao": 1,
+      "estado": "único",
+      "possiveis": [
+        "C34"
+      ],
+      "provas": 2
+    },
+    {
+      "posicao": 2,
+      "estado": "único",
+      "possiveis": [
+        "C04"
+      ],
+      "provas": 1
+    },
+    {
+      "posicao": 3,
+      "estado": "único",
+      "possiveis": [
+        "C28"
+      ],
+      "provas": 1
+    },
+    {
+      "posicao": 4,
+      "estado": "único",
+      "possiveis": [
+        "C11"
+      ],
+      "provas": 1
+    },
+    {
+      "posicao": 5,
+      "estado": "único",
+      "possiveis": [
+        "C22"
+      ],
+      "provas": 1
+    },
+    {
+      "posicao": 6,
+      "estado": "único",
+      "possiveis": [
+        "C08"
+      ],
+      "provas": 1
+    }
+  ],
+  "publicado": true
+}

@@ -1,0 +1,3 @@
+Sistema: Debian GNU/Linux 13 (trixie)
+Memória: 791 MiB em uso de 18008 MiB
+Disco (/): 62 MiB em uso de 32206 MiB (1%)

@@ -1,0 +1,32 @@
+# SPHUNTER · Missão 02 — Rastro 2
+
+O Rastro cruza exportações aprovadas de um projeto e procura as imagens que reproduzem todos os recortes. Para ver os resultados, abra **demonstracao.html** no navegador. A página reproduz cinco execuções salvas e funciona offline.
+
+## Executar no Linux
+
+São necessários Bash, GNU coreutils, awk, Inkscape 1.4, Python 3.10+ com Pillow e as fontes DejaVu Sans e DejaVu Sans Mono. Para o PDF, instale também poppler-utils. No Debian 13, os pacotes principais são inkscape, python3-pil, fonts-dejavu-core e poppler-utils.
+
+Depois de extrair o ZIP, abra o terminal na pasta rastro-2 e execute
+
+```bash
+bash demo.sh
+bash testar.sh demonstracao
+```
+
+O primeiro comando cria a pasta demonstracao com cinco ensaios. Para repetir, use outro destino, por exemplo `bash demo.sh rodada2`. O segundo verifica os resultados e testa os casos adicionais. Para refazer a bateria completa em uma pasta temporária, use `bash testar.sh`.
+
+## Fazer uma recuperação
+
+```bash
+bash rastro.sh --lote exemplo/lote --saida minha-copia \
+  --prova exemplo/cartaz.svg exemplo/prova.png \
+  --prova exemplo/ingresso.svg exemplo/ingresso.png
+```
+
+A primeira prova define a arte principal. Cada prova exige seu SVG e uma exportação PNG feita na mesma geometria. Identifique cada imagem com um id único no SVG. A mesma fonte precisa do mesmo id nas outras peças. No exemplo, foto0 aparece nas duas. Opções adicionais e restrições estão em [USO.md](USO.md).
+
+## Resultado real no Debian 13
+
+**9 testes aprovados** com Bash 5.2.37, Inkscape 1.4 e Python 3.12 com Pillow 13. O cartaz admitiu 17 e 33. O ingresso admitiu 17 e 34. Juntos selecionaram 17. Sem a 17, o conflito impediu a gravação. O PDF do ingresso restituiu a imagem integral de 840 × 840. As seis fontes decodificadas coincidiram com o gabarito. A exportação de controle teve zero pixels divergentes em 1.200 × 900. O gabarito só entra na verificação.
+
+Veja [o registro](testes/resultado.txt), [o laudo do resgate](resultados/05-resgate/relatorio.html) e [o cartaz editável](resultados/05-resgate/recuperado.svg). Cada ensaio inclui sistema.txt com versão do Linux, memória e disco raiz, sem usuário, hostname ou endereços de rede.
