@@ -9,7 +9,7 @@ trap 'rm -rf -- "$tmp"' EXIT
 if (( $# )); then
     cp -R -- "$1" "$tmp/provas"
 else
-    bash demo.sh "$tmp/provas" >"$tmp/execucoes"
+    bash demo.sh "$tmp/provas" >"$tmp/execucoes" || { cat "$tmp/execucoes" >&2; exit 1; }
 fi
 for i in 3 5; do
     inkscape "$tmp/provas/0$i-"*/recuperado.svg -w 1200 -o "$tmp/provas/controle-$i.png" 2>"$tmp/avisos"
@@ -54,3 +54,7 @@ rc=0
 bash rastro.sh "${base[@]}" --saida "$tmp/midias" >"$tmp/log" 2>&1 || rc=$?
 [[ $rc == 2 && -f "$tmp/midias/recuperado.svg" ]]
 echo '09 · Pasta existente preservada.'
+
+if [[ -d qa/independente ]]; then
+    bash testes/validar-caso.sh
+fi

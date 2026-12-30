@@ -25,11 +25,14 @@ while (( $# )); do
             shift 2 ;;
         --acervo)
             (( $# >= 2 )) || falhar 'Falta o documento.'
-            args+=("$1" "$(realpath -e -- "$2")"); shift 2 ;;
+            doc=$(realpath -e -- "$2") || falhar "Documento indisponível."
+            args+=("$1" "$doc"); shift 2 ;;
         --prova|--indicio)
             (( $# >= 3 )) || falhar 'Informe SVG e referência juntos.'
             if [[ $1 == --prova ]]; then provas=$((provas+1)); fi
-            args+=("$1" "$(realpath -e -- "$2")" "$(realpath -e -- "$3")"); shift 3 ;;
+            modelo=$(realpath -e -- "$2") || falhar "SVG indisponível."
+            prova=$(realpath -e -- "$3") || falhar "Referência indisponível."
+            args+=("$1" "$modelo" "$prova"); shift 3 ;;
         -h|--help) ajuda; exit 0 ;;
         *) falhar 'Opção inválida. Consulte --help.' ;;
     esac
