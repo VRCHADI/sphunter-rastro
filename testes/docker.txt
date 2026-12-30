@@ -1,0 +1,11 @@
+Inkscape 1.4 (e7c3feb100, 2024-10-09)
+11.1.0
+01 · empate sem publicar SVG.
+02 · empate sem publicar SVG.
+03 · 6/6 fontes com pixels integrais iguais. Controle em 1200 × 900 sem diferenças.
+04 · conflito sem publicar SVG.
+05 · 6/6 fontes com pixels integrais iguais. Controle em 1200 × 900 sem diferenças.
+06 · JPEG orientou a revisão e manteve o empate.
+07 · Um pixel externo diferente bloqueou a publicação.
+08 · Dois contêineres de mídia, um único candidato por pixels.
+09 · Pasta existente preservada.
