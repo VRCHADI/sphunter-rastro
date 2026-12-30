@@ -55,6 +55,4 @@ bash rastro.sh "${base[@]}" --saida "$tmp/midias" >"$tmp/log" 2>&1 || rc=$?
 [[ $rc == 2 && -f "$tmp/midias/recuperado.svg" ]]
 echo '09 · Pasta existente preservada.'
 
-if [[ -d qa/independente ]]; then
-    bash testes/validar-caso.sh
-fi
+bash testes/validar-caso.sh
